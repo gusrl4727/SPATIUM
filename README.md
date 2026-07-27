@@ -268,11 +268,6 @@ Copyright © Spatium Team. All Rights Reserved.
 Spatium 팀의 사전 서면 허가 없이는 누구도 이 프로젝트의 전부 또는 일부를 사용, 복제, 수정, 병합, 게시, 배포, 재라이선스, 판매하거나 상업적·비상업적 목적으로 이용할 수 없습니다. 저장소를 열람할 수 있다는 사실만으로 어떠한 사용 권한도 부여되지 않습니다.
 
 
-
-## 프로젝트 링크
-
-[https://github.com/dongha0312/Spatium](https://github.com/dongha0312/Spatium)
-
 ---
 
 README 구성은 [Best README Template](https://github.com/othneildrew/Best-README-Template)을 참고했습니다.
